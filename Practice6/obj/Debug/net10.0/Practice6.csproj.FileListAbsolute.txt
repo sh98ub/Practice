@@ -1,0 +1,14 @@
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\obj\Debug\net10.0\Practice6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\obj\Debug\net10.0\Practice6.AssemblyInfoInputs.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\obj\Debug\net10.0\Practice6.AssemblyInfo.cs
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\obj\Debug\net10.0\Practice6.csproj.CoreCompileInputs.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\bin\Debug\net10.0\Practice6.exe
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\bin\Debug\net10.0\Practice6.deps.json
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\bin\Debug\net10.0\Practice6.runtimeconfig.json
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\bin\Debug\net10.0\Practice6.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\bin\Debug\net10.0\Practice6.pdb
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\obj\Debug\net10.0\Practice6.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\obj\Debug\net10.0\refint\Practice6.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\obj\Debug\net10.0\Practice6.pdb
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\obj\Debug\net10.0\Practice6.genruntimeconfig.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\Practice6\obj\Debug\net10.0\ref\Practice6.dll

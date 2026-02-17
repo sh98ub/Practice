@@ -1,0 +1,14 @@
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\bin\Debug\net10.0\StringPractice.exe
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\bin\Debug\net10.0\StringPractice.deps.json
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\bin\Debug\net10.0\StringPractice.runtimeconfig.json
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\bin\Debug\net10.0\StringPractice.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\bin\Debug\net10.0\StringPractice.pdb
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\obj\Debug\net10.0\StringPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\obj\Debug\net10.0\StringPractice.AssemblyInfoInputs.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\obj\Debug\net10.0\StringPractice.AssemblyInfo.cs
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\obj\Debug\net10.0\StringPractice.csproj.CoreCompileInputs.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\obj\Debug\net10.0\StringPractice.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\obj\Debug\net10.0\refint\StringPractice.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\obj\Debug\net10.0\StringPractice.pdb
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\obj\Debug\net10.0\StringPractice.genruntimeconfig.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\StringPractice\obj\Debug\net10.0\ref\StringPractice.dll

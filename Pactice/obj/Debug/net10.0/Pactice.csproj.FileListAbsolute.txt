@@ -1,0 +1,14 @@
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\bin\Debug\net10.0\Pactice.exe
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\bin\Debug\net10.0\Pactice.deps.json
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\bin\Debug\net10.0\Pactice.runtimeconfig.json
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\bin\Debug\net10.0\Pactice.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\bin\Debug\net10.0\Pactice.pdb
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\obj\Debug\net10.0\Pactice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\obj\Debug\net10.0\Pactice.AssemblyInfoInputs.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\obj\Debug\net10.0\Pactice.AssemblyInfo.cs
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\obj\Debug\net10.0\Pactice.csproj.CoreCompileInputs.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\obj\Debug\net10.0\Pactice.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\obj\Debug\net10.0\refint\Pactice.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\obj\Debug\net10.0\Pactice.pdb
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\obj\Debug\net10.0\Pactice.genruntimeconfig.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\Pactice\obj\Debug\net10.0\ref\Pactice.dll

@@ -1,0 +1,46 @@
+using System;
+class Computer
+{
+  public string Processor { get; set; }
+  public int RamSize { get; set; }
+
+  public int HardDiskSize { get; set; }
+
+  public int GraphicCard { get; set; }
+}
+class Desktop:Computer
+{
+  public int MonitorSize { get; set; }
+  public int PowerSupplyVolt { get; set; }
+
+  public double DesktopPriceCalculation()
+  {
+    double processorCost = 0;
+if (Processor == "i3")
+processorCost = 2500;
+else if (Processor == "i5")
+processorCost = 5000;
+else if (Processor == "i7")
+processorCost = 6500;
+double price =
+processorCost +
+(RamSize * 200) +
+(HardDiskSize * 1500) + (GraphicCard * 2500) +
+(DisplaySize * 250) +
+(BatteryVolt * 20);
+return price;
+}
+}
+    
+
+
+class Laptop : Computer
+{
+  public int DisplaySize { get; set; }
+  public int BatteryVolt { get; set; }
+
+  public double LaptopPriceCalculation()
+  {
+    
+  }
+}

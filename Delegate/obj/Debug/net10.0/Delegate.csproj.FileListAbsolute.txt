@@ -1,0 +1,14 @@
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\obj\Debug\net10.0\Delegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\obj\Debug\net10.0\Delegate.AssemblyInfoInputs.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\obj\Debug\net10.0\Delegate.AssemblyInfo.cs
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\obj\Debug\net10.0\Delegate.csproj.CoreCompileInputs.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\bin\Debug\net10.0\Delegate.exe
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\bin\Debug\net10.0\Delegate.deps.json
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\bin\Debug\net10.0\Delegate.runtimeconfig.json
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\bin\Debug\net10.0\Delegate.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\bin\Debug\net10.0\Delegate.pdb
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\obj\Debug\net10.0\Delegate.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\obj\Debug\net10.0\refint\Delegate.dll
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\obj\Debug\net10.0\Delegate.pdb
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\obj\Debug\net10.0\Delegate.genruntimeconfig.cache
+C:\Users\Shubham\OneDrive\Desktop\Practice\Delegate\obj\Debug\net10.0\ref\Delegate.dll
